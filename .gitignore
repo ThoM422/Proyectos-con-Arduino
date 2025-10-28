@@ -1,0 +1,10 @@
+# ... (contenido existente de Java)
+
+# Ignorar archivos generados por Arduino IDE
+*.elf
+*.hex
+*.bin
+*.map
+.build/
+# Ignorar la carpeta 'libraries' si existiera en un proyecto
+libraries/
